@@ -60,17 +60,17 @@ I followed the Google Data Analytics framework:
 Bellabeat-Case-Study/
 ├── sql/
 │   ├── cleaning_queries/
+│   ├── verification/
 │   └── analysis_queries/
 ├── visualizations/          # Screenshots of Tableau dashboards
 ├── README.md
-└── presentation.pdf         # Capstone slide deck
+└── Bellabeat Capstone Project.pdf   # Capstone slide deck
 ```
 
 
 ## How to View the Project
 - SQL queries (cleaning + analysis) → `sql/` folder
-- Interactive Tableau Public Dashboard: [Bellabeat Marketing Insights from Fitbit Data]
-  https://public.tableau.com/views/BellabeatAnalysis_17750641970610/BellabeatMarketingInsightsfromFitbitData
+- Interactive Tableau Public Dashboard: [Bellabeat Marketing Insights from Fitbit Data](https://public.tableau.com/views/BellabeatAnalysis_17750641970610/BellabeatMarketingInsightsfromFitbitData)
 - Full insights, visualizations, and recommendations are documented in this README
 
 ---
